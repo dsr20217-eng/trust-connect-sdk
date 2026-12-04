@@ -37,7 +37,7 @@
 		"@changesets/cli": "2.29.8",
 		"esbuild": "0.27.2",
 		"typescript": "5.9.3",
-		"vitest": "4.0.16"
+		"vitest": "4.1.11"
 	},
 	"pnpm": {
 		"overrides": {
